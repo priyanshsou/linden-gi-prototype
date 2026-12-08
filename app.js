@@ -21,9 +21,9 @@ const FORMULARY = {
   nifedipine: {
     id: "nifedipine",
     code: "LGI-02 · DUAL-ACTION ANALGESIC + VASODILATOR",
-    name: "Nifedipine 0.3% + Lidocaine 1.5% Dual-Relief Cream",
+    name: "Nifedipine 0.3% + Lidocaine 1.5% Dual-Relief Ointment",
     actives: "Nifedipine 0.3% · Lidocaine HCl 1.5%",
-    base: "Non-Irritating Gentle Cream Base",
+    base: "Non-Irritating Gentle Ointment Base",
     supply: "50 mL Frosted Amber Airless Bottle · 90-day supply",
     price: "$72",
     hsa: "HSA / FSA Eligible · Pregnancy-Considered",
